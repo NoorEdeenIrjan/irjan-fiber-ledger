@@ -2,6 +2,8 @@
 
 # Fiber Ledger
 
+[![Check](https://github.com/NoorEdeenIrjan/irjan-fiber-ledger/actions/workflows/check.yml/badge.svg)](https://github.com/NoorEdeenIrjan/irjan-fiber-ledger/actions/workflows/check.yml) · [Interactive demo](https://nooredeenirjan.github.io/#lab) · [MIT](LICENSE)
+
 Check whether a passive link can deliver too little **or too much** power. Offline engineering preview by Noor Edeen Irjan, developed with AI assistance. Synthetic examples only.
 
 [العربية](README.ar.md) · [Example input](examples/link.json) · [Actual CLI output](examples/result.json)
@@ -31,4 +33,4 @@ The example adds 4.2 + 2 + 0.8 + 16 = 23 dB. The hot example changes only minimu
 
 ## Development
 
-Include a synthetic failing case and a hand calculation with changes. Run the tests and compare the CLI output to the fixture. Report sensitive issues privately to the maintainer via [LinkedIn](https://www.linkedin.com/in/noor-edeen-irjan-b1b3b7252/) without attaching real data. Next milestone is an independent review of assumptions and hosted CI. License proposal pending owner approval.
+Include a synthetic failing case and a hand calculation with changes. Run the tests and compare the CLI output to the fixture. Report sensitive issues privately to the maintainer via [LinkedIn](https://www.linkedin.com/in/noor-edeen-irjan-b1b3b7252/) without attaching real data. Next milestone is an independent review of assumptions.
