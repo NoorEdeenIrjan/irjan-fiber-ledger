@@ -1,0 +1,15 @@
+{
+  "txMin": 1,
+  "txMax": 4,
+  "sensitivity": -27,
+  "overload": -8,
+  "reserve": 3,
+  "km": 12,
+  "attenuation": 0.35,
+  "connections": 4,
+  "connectionLoss": 0.5,
+  "splices": 8,
+  "spliceLoss": 0.1,
+  "splitterLoss": 16,
+  "minLoss": 10
+}

@@ -1,0 +1,14 @@
+{
+  "lossDb": 23,
+  "componentsDb": [
+    4.2,
+    2,
+    0.8,
+    16
+  ],
+  "weakestDbm": -22,
+  "strongestDbm": -13,
+  "marginDb": 2,
+  "overloadHeadroomDb": 5,
+  "warnings": []
+}
